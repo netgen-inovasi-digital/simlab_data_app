@@ -39,8 +39,8 @@ Lupa Password
 
   <!-- Logo Section -->
   <div class="col-md-6 bg-light-gray d-flex flex-column justify-content-center align-items-center p-5">
-    <img src="<?= base_url('assets/img/netgen_warna.png') ?>" alt="Logo Laboratorium Terpadu ULM"
-      style="width: 100%; transform: scale(1.2);">
+    <img src="<?= base_url('assets/img/SIMDAT.png') ?>" alt="Logo Laboratorium Terpadu ULM"
+      style="width: 100%; max-width: 270px;">
   </div>
 
 </div>

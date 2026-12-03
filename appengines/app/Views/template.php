@@ -7,7 +7,7 @@
   <title>Arsip Akreditasi</title>
   <link rel="stylesheet" href="<?php echo base_url('assets/css/bootstrap.min.css') ?>">
   <!-- [BARU] Menambahkan Favicon -->
-  <link rel="icon" href="<?= base_url('assets/img/netgen_warna.png') ?>" type="image/png">
+  <link rel="icon" href="<?= base_url('assets/img/SIMDAT.png') ?>" type="image/png">
 
   <link rel="stylesheet" href="<?php echo base_url('assets/css/bootstrap-icons.min.css') ?>">
   <link rel="stylesheet" href="<?php echo base_url('assets/css/style.css?v=0.1113') ?>">
@@ -80,9 +80,9 @@
   <div id="sidebar" class="sidebar pe-0">
     <div class="sidebar-header" style="flex-direction: column; align-items: flex-start; gap: 4px;">
       <!-- Menampilkan logo ULM.png -->
-      <img src="<?= base_url('assets/img/netgen_warna.png') ?>" alt="Logo ULM" class="img-fluid" style="width: 100%; max-width: 180px;">
-      <div class="logo-text-wrapper" style="width: 100%;">
-        <h2 style="color: #1a8a6e; font-size: 0.95rem; font-weight: 600;">Driven by Digital. Defined by Innovation.</h2>
+      <img src="<?= base_url('assets/img/SIMDAT.png') ?>" alt="Logo SIMDAT" class="img-fluid" style="width: 100%; max-width: 170px; align-self: flex-start; margin-bottom: 10px;">
+      <div class="logo-text-wrapper" style="width: 100%; max-width: 220px; align-self: flex-start;">
+        <h2 style="color: #FBA603; font-size: 0.95rem; font-weight: 600;">Sistem Manajemen Data Laboratorium Terpadu</h2>
       </div>
 
       <!-- Wadah untuk teks berjalan -->
